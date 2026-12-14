@@ -2,9 +2,6 @@
 
 Book Vibe is a modern book discovery and management web application where users can explore books, view details, and organize their reading journey in a simple and user-friendly interface.
 
-## 🚀 Live Demo
-
-🔗 Live Site: [Add Your Live Link Here]
 
 ## 📌 Features
 
@@ -30,8 +27,6 @@ Book Vibe is a modern book discovery and management web application where users 
 ### Database
 - MongoDB
 
-### Authentication
-- Firebase Authentication / JWT (If used)
 
 ## 📂 Project Structure
 
@@ -76,14 +71,6 @@ npm install
 npm run dev
 ```
 
-## 🌐 Environment Variables
-
-Create a `.env.local` file in the root directory and add the following variables:
-
-```env
-VITE_API_URL=your_api_url
-VITE_FIREBASE_API_KEY=your_key
-```
 
 ## 🎯 Future Improvements
 
